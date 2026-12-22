@@ -1,0 +1,13 @@
+CPU nüvə: 8 | Spark: 3.5.5
+Sətir sayı: 5446820
+Partition sayı: 8
+root
+ |-- trip_id: long (nullable = true)
+ |-- pickup_ts: timestamp_ntz (nullable = true)
+ |-- pickup_zone: long (nullable = true)
+ |-- distance_km: double (nullable = true)
+ |-- fare: double (nullable = true)
+ |-- payment: string (nullable = true)
+
+
+Spark UI: http://localhost:4040 — screenshot çək, sonra Enter bas...
